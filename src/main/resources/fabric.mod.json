@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lavaelytra",
+  "version": "${version}",
+  "name": "Lava Elytra",
+  "description": "Mantem a velocidade da elytra dentro da lava enquanto estiver com Fire Resistance.",
+  "authors": ["kavemis"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.kavemis.lavaelytra.LavaElytraMod"
+    ]
+  },
+  "mixins": [
+    "lava-elytra.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
